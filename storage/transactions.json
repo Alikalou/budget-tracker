@@ -1,0 +1,26 @@
+[
+    {
+        "id": "tx_68ac2a9b24bfe5.16307100",
+        "type": "expense",
+        "amount": 19.99,
+        "category": "food",
+        "note": "Sandwich",
+        "createdAt": "2025-08-25T09:19:23+00:00"
+    },
+    {
+        "id": "tx_68ad726b02d103.28537770",
+        "type": "expense",
+        "amount": 25,
+        "category": "beverages",
+        "note": "Orange Juice",
+        "createdAt": "2025-08-26T08:38:03+00:00"
+    },
+    {
+        "id": "tx_68c47d8febc4c4.21296876",
+        "type": "income",
+        "amount": 1500,
+        "category": "labor-work",
+        "note": "American wage",
+        "createdAt": "2025-09-12T20:07:43+00:00"
+    }
+]
