@@ -22,5 +22,13 @@
         "category": "labor-work",
         "note": "American wage",
         "createdAt": "2025-09-12T20:07:43+00:00"
+    },
+    {
+        "id": "tx_6981ae6e1d9db5.85452548",
+        "type": "expense",
+        "amount": 19.99,
+        "category": "food",
+        "note": "Sandwich",
+        "createdAt": "2026-02-03T08:14:38+00:00"
     }
 ]
